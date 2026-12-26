@@ -57,7 +57,7 @@ The sector is **moderately concentrated** rather than winner-take-all: establish
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending):*
+*Sorted by GitHub_Stars (descending):*
 
 - **[DuckDB (`duckdb/duckdb`)](https://github.com/duckdb/duckdb)** <a href="https://github.com/duckdb/duckdb/stargazers"><img src="https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white" alt="DuckDB stars"/></a>  
   Ultra-fast, in-process open-source analytical SQL engine written in C++ featuring native extensions (`postgres`, `mysql`, `sqlite`, `httpfs`, `iceberg`) to attach and join live databases directly without ETL.
