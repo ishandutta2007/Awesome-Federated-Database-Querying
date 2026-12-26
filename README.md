@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Data Federation](https://mongodb.com)**  
-
-  Serverless query federation service allowing developers to query, join, and aggregate live MongoDB Atlas clusters alongside AWS S3, Azure Blob, and Google Cloud Storage buckets using MQL or SQL.
-
-
-
-- **[Starburst Galaxy](https://starburst.io)**  
-
-  Fully managed cloud data lakehouse and federated SQL platform powered by Trino featuring Warp Speed caching, cross-cloud governance, and 50+ enterprise database connectors.
-
-
-
-- **[Dremio Cloud](https://dremio.com)**  
-
-  Self-service lakehouse and federated query platform built on Apache Arrow and Apache Iceberg offering semantic virtual views, Reflections acceleration, and zero-copy database federation.
-
-
-
-- **[Denodo Platform](https://denodo.com)**  
-
-  Industry-benchmark enterprise data virtualization and logical data fabric suite unifying relational databases, cloud warehouses, SaaS APIs, and mainframes with AI-assisted query optimization.
-
-
-
-- **[Trino (Enterprise / Managed Cloud Providers)](https://trino.io)**  
-
-  Commercial managed offerings (Starburst, Amazon Athena, Alibaba EMR) built around the open-source Trino MPP SQL engine for interactive cross-database analytics.
-
-
-
-- **[Presto (IBM watsonx.data & Managed Presto)](https://prestodb.io)**  
-
-  Enterprise-supported distributed SQL query engine (with native C++ Velox acceleration) federating object storage, relational databases, and NoSQL stores for BI and AI workloads.
-
-
-
-- **[CData Virtuality & CData Connect Cloud](https://cdata.com)**  
-
-  Enterprise data virtualization and universal connectivity platform exposing 270+ relational databases, NoSQL stores, ERPs, and SaaS APIs as unified virtual SQL endpoints.
-
-
-
-- **[Hasura DDN (Data Delivery Network)](https://hasura.io)**  
-
-  Next-generation federated GraphQL and semantic data delivery platform uniting PostgreSQL, MongoDB, SQL Server, Snowflake, and REST APIs into a single low-latency supergraph.
-
-
-
-- **[Apollo GraphOS (Apollo Federation)](https://apollographql.com)**  
-
-  Enterprise GraphQL supergraph platform enabling organizations to compose distributed domain subgraphs and database backends into a unified, governed API graph.
-
-
-
-- **[WunderGraph Cosmo Cloud](https://wundergraph.com)**  
-
-  Cloud-native GraphQL Federation and API management platform providing schema registry, distributed tracing, and high-throughput supergraph routing across microservices and databases.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Trino (Enterprise / Managed Cloud Providers)](https://trino.io)** | Commercial managed offerings (Amazon Athena, Starburst, Alibaba EMR) built around the open-source Trino MPP SQL engine for interactive cross-database analytics. | **$5.00 / TB** scanned on Amazon Athena (10 MB min/query); Starburst Galaxy Pro starts at **~$0.50 / credit**. | **Athena:** No free SQL queries (DDL & failed 0-byte queries free). **Starburst Galaxy:** 3 forever-free clusters + 30-day Enterprise trial ($500 credits). | **~$716.92B** annual revenue (Amazon FY2025) |
+| **[Presto (IBM watsonx.data & Managed Presto)](https://prestodb.io)** | Enterprise-supported distributed SQL query engine (with native C++ Velox acceleration) federating object storage, relational databases, and NoSQL stores for BI and AI workloads. | Starts at **~$1.00 / Resource Unit (RU)** pay-per-use on IBM Cloud. | **Lite Plan:** **30-day** free trial with **500 Resource Units** (max 1 small Presto engine + 1 small Spark engine). | **~$67.54B** annual revenue (IBM FY2025) |
+| **[MongoDB Atlas Data Federation](https://mongodb.com)** | Serverless query federation service allowing developers to query, join, and aggregate live MongoDB Atlas clusters alongside AWS S3, Azure Blob, and Google Cloud Storage buckets using MQL or SQL. | Starts at **$5.00 / TB** of data processed (10 MB minimum per query). | **No free tier** for Data Federation (10 MB min charge per query; M0 free tier is 512 MB for core Atlas clusters only). | **~$2.46B** annual revenue (MongoDB FY2026) |
+| **[Starburst Galaxy](https://starburst.io)** | Fully managed cloud data lakehouse and federated SQL platform powered by Trino featuring Warp Speed caching, cross-cloud governance, and 50+ enterprise database connectors. | Pro tier starts at **~$0.50 / compute credit** (pay-as-you-go). | **Free-forever tier:** Up to **3 standard clusters**; plus **30-day** Enterprise free trial with **$500 in compute credits**. | **$3.35B** valuation (>$100M ARR) |
+| **[Dremio Cloud](https://dremio.com)** | Self-service lakehouse and federated query platform built on Apache Arrow and Apache Iceberg offering semantic virtual views, Reflections acceleration, and zero-copy database federation. | Starts at **$0.20 / Dremio Compute Unit (DCU)** (pay-as-you-go). | **30-day** free trial with **$400 in compute credits** (Community Edition available free for self-hosting). | **$2.0B** valuation (~$40M–$66M est. revenue) |
+| **[Apollo GraphOS (Apollo Federation)](https://apollographql.com)** | Enterprise GraphQL supergraph platform enabling organizations to compose distributed domain subgraphs and database backends into a unified, governed API graph. | Developer plan starts at **$5.00 / million requests**. | **Free-forever tier:** **60 requests/min** per router instance, **3 team members**, 1 router instance/variant, **1-day** data retention. | **$1.5B** valuation (~$37M–$83M est. ARR) |
+| **[Denodo Platform](https://denodo.com)** | Industry-benchmark enterprise data virtualization and logical data fabric suite unifying relational databases, cloud warehouses, SaaS APIs, and mainframes with AI-assisted query optimization. | AWS Marketplace PAYG starts around **$35.51 / hour** (software fee on `m6i.xlarge`/`m6a.xlarge`, excl. AWS infra). | **Developer Tier:** **60-day** free evaluation; **Professional Tier:** **30-day** free trial on AWS/Azure/GCP marketplaces. | **>$1B** valuation (~$160M–$280M+ est. revenue) |
+| **[Hasura DDN (Data Delivery Network)](https://hasura.io)** | Next-generation federated GraphQL and semantic data delivery platform uniting PostgreSQL, MongoDB, SQL Server, Snowflake, and REST APIs into a single low-latency supergraph. | DDN Base plan starts at **$5.00 / active model / month** (model >1,000 hits/month). | **Free-forever tier:** **1 supergraph developer**, unlimited models & API requests, **15-minute** observability/trace retention. | **$1.0B** valuation (~$30M–$40M+ est. ARR) |
+| **[CData Virtuality & CData Connect Cloud](https://cdata.com)** | Enterprise data virtualization and universal connectivity platform exposing 270+ relational databases, NoSQL stores, ERPs, and SaaS APIs as unified virtual SQL endpoints. | CData Connect Cloud/AI starts at **$79 / month** billed annually (**$99 / month** monthly). | **14-day** fully functional free trial (no credit card required); Connect Spreadsheets free tier: **1 user, 3 data sources**. | **~$800M** valuation (~$100M ARR) |
+| **[WunderGraph Cosmo Cloud](https://wundergraph.com)** | Cloud-native GraphQL Federation and API management platform providing schema registry, distributed tracing, and high-throughput supergraph routing across microservices and databases. | Launch plan starts at **$499 / month** (up to 10 team members, 250M requests/month). | **Free-forever Developer tier:** Up to **10M requests/month**, **3 team members**, 1 federated graph, 10 subgraphs, **7-day** retention. | **~$25M–$50M** est. valuation ($10.5M total funding) |
 
 
 
